@@ -2,5 +2,4 @@
 ## Meine erste Fehlermeldung
 hab die nicht kopiert aber nevermind got the problem
 ## Was sie bedeutet, in meinen Worten
-Felix der dumme hat statt git, gti geschrieben hihi
-wollen nochmal schauen
+gti : Die Benennung "gti" wurde nicht als Name eines Cmdlet, einer Funktion, einer Skriptdatei oder eines ausführbaren Programms erkannt
